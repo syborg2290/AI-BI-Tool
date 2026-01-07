@@ -81,7 +81,7 @@ litellm==1.68.0
 loguru==0.7.3
 markdown-it-py==3.0.0
 MarkupSafe==3.0.2
-marshmallow==3.26.1
+marshmallow==3.26.2
 matplotlib-inline==0.1.7
 mdurl==0.1.2
 mmh3==5.1.0
